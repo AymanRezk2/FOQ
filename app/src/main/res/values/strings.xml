@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FOQ</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_settings">Settings</string>
+    <string name="back">Back</string>
+
+    <!-- Durations -->
+    <string name="dur_min">%1$dm</string>
+    <string name="dur_hm">%1$dh %2$dm</string>
+    <string name="dur_sec">%1$ds</string>
+
+    <!-- Onboarding -->
+    <string name="onb_1_title">Hey there, I\'m Foqi 👋</string>
+    <string name="onb_1_body">I\'ll keep you company while you scroll, and tap your shoulder when time starts slipping away.</string>
+    <string name="onb_2_title">Friendly nudges, not lectures</string>
+    <string name="onb_2_body">Pick the apps that eat your time. After a few minutes of non-stop use I\'ll pop in with a light message.</string>
+    <string name="onb_3_title">Set a goal, win your day</string>
+    <string name="onb_3_body">Set a daily scroll budget and watch your progress, streaks and the times you stopped on your own.</string>
+    <string name="onb_next">Next</string>
+    <string name="onb_start">Let\'s go</string>
+    <string name="onb_skip">Skip</string>
+    <string name="perm_title">A few small permissions</string>
+    <string name="perm_body">Everything stays on your phone. Nothing is uploaded anywhere.</string>
+    <string name="perm_usage_title">Usage access</string>
+    <string name="perm_usage_body">To measure your real time in the apps you choose.</string>
+    <string name="perm_overlay_title">Display over other apps</string>
+    <string name="perm_overlay_body">So the reminder can appear on top of the app.</string>
+    <string name="perm_notif_title">Notifications</string>
+    <string name="perm_notif_body">For daily goal alerts and the monitoring notice.</string>
+    <string name="perm_grant">Allow</string>
+    <string name="perm_granted">Done ✓</string>
+    <string name="perm_continue">Continue</string>
+    <string name="perm_usage_needed">Usage access is needed to track your time.</string>
+
+    <!-- Home -->
+    <string name="home_morning">Good morning ☀️</string>
+    <string name="home_afternoon">Good afternoon 🌤️</string>
+    <string name="home_evening">Good evening 🌙</string>
+    <string name="home_title">Let\'s guard your time</string>
+    <string name="home_today_usage">Today\'s usage</string>
+    <string name="home_of_goal">of %1$s</string>
+    <string name="home_remaining">%1$s left</string>
+    <string name="home_over">%1$s over goal</string>
+    <string name="home_next_warning">Next reminder</string>
+    <string name="home_next_in">in %1$s</string>
+    <string name="home_next_idle">after %1$s non-stop</string>
+    <string name="home_next_waiting">on screen now</string>
+    <string name="home_paused">paused</string>
+    <string name="home_status">Monitoring</string>
+    <string name="home_status_on">FOQ is on</string>
+    <string name="home_status_off">FOQ is off</string>
+    <string name="home_tap_off">Tap to pause</string>
+    <string name="home_tap_on">Tap to start</string>
+    <string name="home_apps_title">Apps I watch</string>
+    <string name="home_apps_edit">Edit</string>
+    <string name="home_apps_empty">You haven\'t picked any apps yet.</string>
+    <string name="home_apps_choose">Pick apps</string>
+    <string name="home_permission">FOQ needs usage access to measure your real time.</string>
+    <string name="home_fix">Fix it</string>
+
+    <!-- Apps -->
+    <string name="apps_title">Pick your apps</string>
+    <string name="apps_subtitle">Which apps steal your time the most?</string>
+    <string name="apps_search">Search apps</string>
+    <string name="apps_suggested">Usual time thieves</string>
+    <string name="apps_all">All apps</string>
+    <string name="apps_save">Save · %1$d</string>
+    <string name="apps_loading">Loading your apps…</string>
+
+    <!-- Stats -->
+    <string name="stats_header">Look what you did today 👀</string>
+    <string name="stats_total_today">Monitored time today</string>
+    <string name="stats_saved">≈ %1$s saved</string>
+    <string name="stats_saved_hint">Estimate: each time you stopped on a reminder ≈ one more round of scrolling avoided.</string>
+    <string name="stats_goal_title">Daily goal</string>
+    <string name="stats_goal_pct">%1$d%%</string>
+    <string name="stats_week_title">Your week</string>
+    <string name="stats_within">Within goal</string>
+    <string name="stats_over">Over goal</string>
+    <string name="stats_apps_title">Time per app</string>
+    <string name="stats_apps_empty">No time in your apps today yet. Nice!</string>
+    <string name="stats_achievements">Your wins</string>
+    <string name="stats_stops">times you stopped on time</string>
+    <string name="stats_streak">days in a row within goal</string>
+    <string name="stats_no_permission">Grant usage access to see your real stats. FOQ never shows made-up numbers.</string>
+    <string name="stats_mood_great">You\'re running your phone, not the other way around 💪</string>
+    <string name="stats_mood_ok">Doing fine, just keep an eye on the clock ⏰</string>
+    <string name="stats_mood_over">Today got away a bit… tomorrow is a fresh page ✨</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Make FOQ yours</string>
+    <string name="settings_goal">Daily goal</string>
+    <string name="settings_goal_value">%1$d min per day</string>
+    <string name="settings_interval">Remind me after</string>
+    <string name="settings_interval_hint">Minutes of non-stop use before the reminder appears</string>
+    <string name="settings_min_short">%1$dm</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="theme_light">Light ☀️</string>
+    <string name="theme_dark">Dark 🌙</string>
+    <string name="theme_system">Auto</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_en">English</string>
+    <string name="settings_roast">Roast Mode 🔥</string>
+    <string name="settings_roast_hint">FOQ gets sarcastic and blunt. Funny, never insulting.</string>
+    <string name="settings_roast_level">Intensity</string>
+    <string name="roast_level_1">Mild</string>
+    <string name="roast_level_2">Medium</string>
+    <string name="roast_level_3">Spicy</string>
+    <string name="settings_monitoring">Monitoring</string>
+    <string name="settings_monitoring_hint">Watch the selected apps in the background</string>
+    <string name="settings_goal_notifs">Goal alerts</string>
+    <string name="settings_goal_notifs_hint">At 75% and 100% of your daily goal</string>
+    <string name="settings_categories">Message types</string>
+    <string name="settings_categories_hint">Turn off any type you don\'t want to see</string>
+    <string name="settings_apps">Monitored apps</string>
+    <string name="settings_apps_count">%1$d apps selected</string>
+    <string name="settings_messages">My messages</string>
+    <string name="settings_messages_hint">Write your own reminders</string>
+    <string name="settings_permissions">Permissions</string>
+    <string name="settings_general">General</string>
+    <string name="settings_about">FOQ 2.0 · all data stays on your device</string>
+
+    <!-- Message categories -->
+    <string name="cat_first">First reminder</string>
+    <string name="cat_second">Second reminder</string>
+    <string name="cat_third">Third reminder and up</string>
+    <string name="cat_success">After you leave</string>
+    <string name="cat_goal">Daily goal</string>
+    <string name="cat_daily">Daily motivation</string>
+    <string name="cat_roast">Roast</string>
+
+    <!-- Custom messages -->
+    <string name="msgs_title">Your messages</string>
+    <string name="msgs_subtitle">Write the words you need to hear</string>
+    <string name="msgs_hint">Write a reminder…</string>
+    <string name="msgs_add">Add</string>
+    <string name="msgs_shows_in">Shows as:</string>
+    <string name="msgs_empty">No personal messages yet. Write your first one!</string>
+    <string name="msgs_builtin">FOQ\'s ready-made messages</string>
+    <string name="msgs_mine">Mine</string>
+    <string name="msgs_test">Preview the reminder</string>
+    <string name="msgs_delete">Delete</string>
+
+    <!-- Warning -->
+    <string name="warn_session">%1$s in %2$s</string>
+    <string name="warn_leave">Close it, back to life</string>
+    <string name="warn_snooze">%1$d more minutes</string>
+    <string name="warn_count">Reminder #%1$d</string>
+    <string name="warn_neutral">You\'ve been scrolling for %1$s.</string>
+    <string name="warn_preview">Preview</string>
+    <string name="success_neutral">Closed. Well done.</string>
+    <string name="daily_neutral">Today is yours.</string>
+
+    <!-- Notifications -->
+    <string name="ch_monitor">Monitoring</string>
+    <string name="ch_alerts">Reminders and goals</string>
+    <string name="notif_running">FOQ is watching your time</string>
+    <string name="notif_today">%1$s today of %2$s goal</string>
+    <string name="notif_kept_title">Yesterday you stayed within goal 🎉</string>
+
+    <string-array name="week_short">
+        <item>Mon</item><item>Tue</item><item>Wed</item><item>Thu</item><item>Fri</item><item>Sat</item><item>Sun</item>
+    </string-array>
+
+    <!-- Smart message pools -->
+    <string-array name="msg_first">
+        <item>Heads up, champ. Time is flying ❤️</item>
+        <item>Quick check: still enjoying this, or just scrolling?</item>
+        <item>A few minutes already. Shall we wrap up soon? 🙂</item>
+        <item>Take a breath. Look up for a second 🌿</item>
+    </string-array>
+    <string-array name="msg_second">
+        <item>Still here? Didn\'t we say we\'d close it? 😂</item>
+        <item>Second reminder… the scroll is winning this round.</item>
+        <item>That \"one more video\" turned into ten, right? 😅</item>
+        <item>Your thumb deserves a break too.</item>
+    </string-array>
+    <string-array name="msg_third">
+        <item>Come on, wake up! You forgot why you opened this!</item>
+        <item>Third time\'s the charm: close it now 🚪</item>
+        <item>Your plans for today are waiting for you outside this app.</item>
+        <item>Okay, it\'s officially a marathon. Time to stop 🏁</item>
+    </string-array>
+    <string-array name="msg_success">
+        <item>Yes! You\'re the one in control of your time 👏</item>
+        <item>Closed like a pro. Proud of you ✨</item>
+        <item>That\'s how it\'s done! Go live a little 🌞</item>
+        <item>One more win for you, zero for the scroll 🏆</item>
+    </string-array>
+    <string-array name="msg_goal_75">
+        <item>Your scroll budget is almost gone 😅</item>
+        <item>75% of today\'s goal used. Spend the rest wisely!</item>
+    </string-array>
+    <string-array name="msg_goal_100">
+        <item>That\'s enough, champ. There\'s a life outside the phone ❤️</item>
+        <item>Daily goal reached. The rest of the day is offline time 🌳</item>
+    </string-array>
+    <string-array name="msg_goal_kept">
+        <item>You stayed within your goal. Legend 🎉</item>
+        <item>A whole day within budget. Keep the streak going 🔥</item>
+    </string-array>
+    <string-array name="msg_daily">
+        <item>Small breaks make big days 🌱</item>
+        <item>Your phone is a tool, not a boss.</item>
+        <item>Less scrolling, more living ✨</item>
+        <item>Today you decide where your time goes.</item>
+        <item>One hour back is a whole hobby 🎨</item>
+        <item>The best feed is real life 🌤️</item>
+    </string-array>
+    <string-array name="msg_roast_1">
+        <item>What exactly are you scrolling through for so long?</item>
+        <item>Is someone paying you to scroll?</item>
+        <item>Fascinating content, I\'m sure 🙄</item>
+        <item>Your thumb has run a marathon today.</item>
+    </string-array>
+    <string-array name="msg_roast_2">
+        <item>Congrats, you spent time you could\'ve used on something useful 😂</item>
+        <item>You came in to watch one video… 45 minutes ago!</item>
+        <item>The algorithm says thanks for your service.</item>
+        <item>If scrolling were a sport, you\'d be on the national team.</item>
+    </string-array>
+    <string-array name="msg_roast_3">
+        <item>Close it, legend. The future won\'t wait for you.</item>
+        <item>At this point the app should be paying YOU rent.</item>
+        <item>Your goals called. They miss you.</item>
+        <item>Even your phone battery is begging you to stop 🔋</item>
+    </string-array>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FOQ" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:statusBarColor">@color/cream</item>
+        <item name="android:navigationBarColor">@color/cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme.FOQ.Warning">
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+    </style>
+    <color name="cream">#FFF8E7</color>
+    <color name="sun">#FFD45C</color>
+    <color name="ink">#1F1B16</color>
+</resources>

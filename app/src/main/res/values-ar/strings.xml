@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">فوق</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_stats">إحصائياتي</string>
+    <string name="nav_messages">الرسائل</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="back">رجوع</string>
+
+    <string name="dur_min">%1$d د</string>
+    <string name="dur_hm">%1$d س %2$d د</string>
+    <string name="dur_sec">%1$d ث</string>
+
+    <string name="onb_1_title">أهلاً، أنا فوقي 👋</string>
+    <string name="onb_1_body">هفضل معاك وأنت بتسكرول، وأخبط على كتفك لما الوقت يبدأ يجري منك.</string>
+    <string name="onb_2_title">تنبيهات لطيفة، مش محاضرات</string>
+    <string name="onb_2_body">اختار التطبيقات اللي بتاكل وقتك، وبعد كام دقيقة استخدام متواصل هطلعلك برسالة خفيفة.</string>
+    <string name="onb_3_title">حط هدف، واكسب يومك</string>
+    <string name="onb_3_body">حدد ميزانية سكرول يومية، وتابع تقدمك وأيامك المتتالية والمرات اللي قفلت فيها بنفسك.</string>
+    <string name="onb_next">التالي</string>
+    <string name="onb_start">يلا بينا</string>
+    <string name="onb_skip">تخطي</string>
+    <string name="perm_title">شوية إذونات صغيرين</string>
+    <string name="perm_body">كل حاجة بتفضل على موبايلك، ومفيش أي بيانات بتترفع لأي مكان.</string>
+    <string name="perm_usage_title">الوصول للاستخدام</string>
+    <string name="perm_usage_body">عشان أحسب وقتك الحقيقي في التطبيقات اللي اخترتها.</string>
+    <string name="perm_overlay_title">الظهور فوق التطبيقات</string>
+    <string name="perm_overlay_body">عشان التنبيه يظهر فوق التطبيق نفسه.</string>
+    <string name="perm_notif_title">الإشعارات</string>
+    <string name="perm_notif_body">لتنبيهات الهدف اليومي وإشعار المراقبة.</string>
+    <string name="perm_grant">اسمح</string>
+    <string name="perm_granted">تمام ✓</string>
+    <string name="perm_continue">كمّل</string>
+    <string name="perm_usage_needed">إذن الوصول للاستخدام مهم عشان نحسب وقتك.</string>
+
+    <string name="home_morning">صباح الفل ☀️</string>
+    <string name="home_afternoon">يومك سعيد 🌤️</string>
+    <string name="home_evening">مساء الخير 🌙</string>
+    <string name="home_title">يلا نحافظ على وقتك</string>
+    <string name="home_today_usage">استخدامك النهارده</string>
+    <string name="home_of_goal">من %1$s</string>
+    <string name="home_remaining">فاضلك %1$s</string>
+    <string name="home_over">عديت هدفك بـ %1$s</string>
+    <string name="home_next_warning">التنبيه الجاي</string>
+    <string name="home_next_in">بعد %1$s</string>
+    <string name="home_next_idle">بعد %1$s متواصلين</string>
+    <string name="home_next_waiting">ظاهر دلوقتي</string>
+    <string name="home_paused">متوقف</string>
+    <string name="home_status">المراقبة</string>
+    <string name="home_status_on">فوق شغال</string>
+    <string name="home_status_off">فوق واقف</string>
+    <string name="home_tap_off">دوس عشان توقفه</string>
+    <string name="home_tap_on">دوس عشان تشغّله</string>
+    <string name="home_apps_title">التطبيقات اللي بنراقبها</string>
+    <string name="home_apps_edit">تعديل</string>
+    <string name="home_apps_empty">لسه مختارتش أي تطبيق.</string>
+    <string name="home_apps_choose">اختار تطبيقات</string>
+    <string name="home_permission">فوق محتاج إذن الوصول للاستخدام عشان يحسب وقتك بجد.</string>
+    <string name="home_fix">صلّحها</string>
+
+    <string name="apps_title">اختار تطبيقاتك</string>
+    <string name="apps_subtitle">إيه أكتر تطبيقات بتسرق وقتك؟</string>
+    <string name="apps_search">دوّر على تطبيق</string>
+    <string name="apps_suggested">حرامية الوقت المعتادين</string>
+    <string name="apps_all">كل التطبيقات</string>
+    <string name="apps_save">حفظ · %1$d</string>
+    <string name="apps_loading">بنجيب تطبيقاتك…</string>
+
+    <string name="stats_header">بص عملت إيه النهارده؟ 👀</string>
+    <string name="stats_total_today">وقت المراقبة النهارده</string>
+    <string name="stats_saved">وفّرت حوالي %1$s</string>
+    <string name="stats_saved_hint">تقدير: كل مرة قفلت فيها عند التنبيه ≈ لفة سكرول كاملة وفّرتها.</string>
+    <string name="stats_goal_title">هدفك اليومي</string>
+    <string name="stats_goal_pct">%1$d%%</string>
+    <string name="stats_week_title">أسبوعك</string>
+    <string name="stats_within">جوه الهدف</string>
+    <string name="stats_over">فوق الهدف</string>
+    <string name="stats_apps_title">وقتك في كل تطبيق</string>
+    <string name="stats_apps_empty">مفيش وقت في تطبيقاتك النهارده لسه. عاش!</string>
+    <string name="stats_achievements">إنجازاتك</string>
+    <string name="stats_stops">مرة قفلت في الوقت</string>
+    <string name="stats_streak">يوم ورا بعض جوه الهدف</string>
+    <string name="stats_no_permission">اسمح بالوصول للاستخدام عشان تشوف أرقامك الحقيقية. فوق عمره ما بيعرض أرقام وهمية.</string>
+    <string name="stats_mood_great">أنت اللي ماسك الموبايل، مش هو اللي ماسكك 💪</string>
+    <string name="stats_mood_ok">ماشي كويس، بس خلي عينك على الساعة ⏰</string>
+    <string name="stats_mood_over">النهارده فلت شوية… بكره صفحة جديدة ✨</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_subtitle">خلّي فوق على مزاجك</string>
+    <string name="settings_goal">الهدف اليومي</string>
+    <string name="settings_goal_value">%1$d دقيقة في اليوم</string>
+    <string name="settings_interval">نبهني بعد</string>
+    <string name="settings_interval_hint">كام دقيقة استخدام متواصل قبل ما التنبيه يظهر</string>
+    <string name="settings_min_short">%1$d د</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="theme_light">فاتح ☀️</string>
+    <string name="theme_dark">غامق 🌙</string>
+    <string name="theme_system">تلقائي</string>
+    <string name="settings_language">اللغة</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_en">English</string>
+    <string name="settings_roast">وضع التحفيل 🔥</string>
+    <string name="settings_roast_hint">فوق هيبقى أسخف وأصرح. هزار، عمره ما يبقى إهانة.</string>
+    <string name="settings_roast_level">الدرجة</string>
+    <string name="roast_level_1">خفيف</string>
+    <string name="roast_level_2">متوسط</string>
+    <string name="roast_level_3">حرّاق</string>
+    <string name="settings_monitoring">المراقبة</string>
+    <string name="settings_monitoring_hint">راقب التطبيقات المختارة في الخلفية</string>
+    <string name="settings_goal_notifs">تنبيهات الهدف</string>
+    <string name="settings_goal_notifs_hint">عند ٧٥٪ و١٠٠٪ من هدفك اليومي</string>
+    <string name="settings_categories">أنواع الرسائل</string>
+    <string name="settings_categories_hint">اقفل أي نوع مش عايز تشوفه</string>
+    <string name="settings_apps">التطبيقات المراقبة</string>
+    <string name="settings_apps_count">%1$d تطبيقات مختارة</string>
+    <string name="settings_messages">رسائلي</string>
+    <string name="settings_messages_hint">اكتب تنبيهاتك بنفسك</string>
+    <string name="settings_permissions">الإذونات</string>
+    <string name="settings_general">عام</string>
+    <string name="settings_about">فوق 2.0 · كل بياناتك على جهازك بس</string>
+
+    <string name="cat_first">التنبيه الأول</string>
+    <string name="cat_second">التنبيه التاني</string>
+    <string name="cat_third">التالت وما بعده</string>
+    <string name="cat_success">بعد ما تقفل</string>
+    <string name="cat_goal">الهدف اليومي</string>
+    <string name="cat_daily">تحفيز يومي</string>
+    <string name="cat_roast">تحفيل</string>
+
+    <string name="msgs_title">رسايلك أنت</string>
+    <string name="msgs_subtitle">اكتب الكلام اللي محتاج تسمعه</string>
+    <string name="msgs_hint">اكتب تنبيه…</string>
+    <string name="msgs_add">إضافة</string>
+    <string name="msgs_shows_in">تظهر في:</string>
+    <string name="msgs_empty">لسه مفيش رسايل خاصة. اكتب أول واحدة!</string>
+    <string name="msgs_builtin">رسايل فوق الجاهزة</string>
+    <string name="msgs_mine">بتاعتي</string>
+    <string name="msgs_test">جرّب التنبيه</string>
+    <string name="msgs_delete">مسح</string>
+
+    <string name="warn_session">%1$s في %2$s</string>
+    <string name="warn_leave">اقفل وارجع لحياتك</string>
+    <string name="warn_snooze">%1$d دقايق كمان</string>
+    <string name="warn_count">التنبيه رقم %1$d</string>
+    <string name="warn_neutral">بقالك %1$s بتسكرول.</string>
+    <string name="warn_preview">تجربة</string>
+    <string name="success_neutral">قفلت. برافو عليك.</string>
+    <string name="daily_neutral">النهارده بتاعك.</string>
+
+    <string name="ch_monitor">المراقبة</string>
+    <string name="ch_alerts">التنبيهات والأهداف</string>
+    <string name="notif_running">فوق بيراقب وقتك</string>
+    <string name="notif_today">%1$s النهارده من هدف %2$s</string>
+    <string name="notif_kept_title">امبارح فضلت جوه هدفك 🎉</string>
+
+    <string-array name="week_short">
+        <item>إتنين</item><item>تلات</item><item>أربع</item><item>خميس</item><item>جمعة</item><item>سبت</item><item>حد</item>
+    </string-array>
+
+    <string-array name="msg_first">
+        <item>خد بالك يا بطل، الوقت بيجري ❤️</item>
+        <item>سؤال سريع: لسه مستمتع ولا بتقلب وخلاص؟</item>
+        <item>عدّى شوية وقت، نقفل قريب؟ 🙂</item>
+        <item>خد نفس، وارفع عينك من الشاشة ثانية 🌿</item>
+    </string-array>
+    <string-array name="msg_second">
+        <item>لسه هنا؟ مش قولنا هنقفل؟ 😂</item>
+        <item>تاني تنبيه… السكرول كسبان الجولة دي.</item>
+        <item>«فيديو واحد بس» بقوا عشرة، صح؟ 😅</item>
+        <item>صباعك كمان من حقه يرتاح.</item>
+    </string-array>
+    <string-array name="msg_third">
+        <item>يا عم فوق بقى، أنت نسيت كنت داخل تعمل إيه!</item>
+        <item>التالتة تابتة: اقفل دلوقتي 🚪</item>
+        <item>خططك النهارده مستنياك بره التطبيق ده.</item>
+        <item>خلاص بقت ماراثون رسمي. وقت الوقفة 🏁</item>
+    </string-array>
+    <string-array name="msg_success">
+        <item>عاش! كده أنت اللي متحكم في وقتك 👏</item>
+        <item>قفلت زي المحترفين. فخور بيك ✨</item>
+        <item>هو ده الكلام! روح عيش شوية 🌞</item>
+        <item>نقطة ليك، وصفر للسكرول 🏆</item>
+    </string-array>
+    <string-array name="msg_goal_75">
+        <item>قربت تخلص ميزانيتك بتاعة السكرول 😅</item>
+        <item>استهلكت ٧٥٪ من هدف النهارده. صرف الباقي بالعقل!</item>
+    </string-array>
+    <string-array name="msg_goal_100">
+        <item>كفاية كده يا بطل، عندك حياة بره الموبايل ❤️</item>
+        <item>وصلت لهدفك اليومي. باقي اليوم أوفلاين 🌳</item>
+    </string-array>
+    <string-array name="msg_goal_kept">
+        <item>فضلت جوه هدفك. أسطورة 🎉</item>
+        <item>يوم كامل جوه الميزانية. كمّل السلسلة 🔥</item>
+    </string-array>
+    <string-array name="msg_daily">
+        <item>البريكات الصغيرة بتعمل أيام كبيرة 🌱</item>
+        <item>موبايلك أداة، مش مدير عليك.</item>
+        <item>سكرول أقل، حياة أكتر ✨</item>
+        <item>النهارده أنت اللي بتقرر وقتك يروح فين.</item>
+        <item>ساعة زيادة تكفي هواية كاملة 🎨</item>
+        <item>أحلى فيد هو الحياة الحقيقية 🌤️</item>
+    </string-array>
+    <string-array name="msg_roast_1">
+        <item>أنت بتقلب في إيه بقالك ساعة؟</item>
+        <item>هو فيه حد بيدفعلك على السكرول؟</item>
+        <item>محتوى عظيم أكيد 🙄</item>
+        <item>صباعك جري ماراثون النهارده.</item>
+    </string-array>
+    <string-array name="msg_roast_2">
+        <item>مبروك، ضيعت وقت كان ممكن تعمل فيه حاجة مفيدة 😂</item>
+        <item>أنت داخل تشوف فيديو واحد من 45 دقيقة!</item>
+        <item>الألجوريزم بيشكرك على خدماتك.</item>
+        <item>لو السكرول رياضة كنت لعبت في المنتخب.</item>
+    </string-array>
+    <string-array name="msg_roast_3">
+        <item>اقفل يا أسطورة، المستقبل مش هيستناك.</item>
+        <item>بالمنظر ده التطبيق المفروض يدفعلك إيجار.</item>
+        <item>أهدافك بتسأل عليك، وحشتهم.</item>
+        <item>حتى البطارية بتترجاك تقفل 🔋</item>
+    </string-array>
+</resources>

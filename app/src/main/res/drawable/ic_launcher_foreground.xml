@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- clock bells -->
+    <path android:fillColor="#F28B7D" android:strokeColor="#1F1B16" android:strokeWidth="2.2"
+        android:pathData="M33,38 a9,9 0 0,1 14,-8 z" />
+    <path android:fillColor="#F28B7D" android:strokeColor="#1F1B16" android:strokeWidth="2.2"
+        android:pathData="M75,38 a9,9 0 0,0 -14,-8 z" />
+    <!-- body -->
+    <path android:fillColor="#FFD45C" android:strokeColor="#1F1B16" android:strokeWidth="2.6"
+        android:pathData="M54,32 C68,31 77,42 77,56 C77,70 67,79 54,79 C40,79 31,70 31,56 C31,42 40,33 54,32 Z" />
+    <!-- eyes -->
+    <path android:fillColor="#1F1B16" android:pathData="M45,52 m-3,0 a3,3.6 0 1,0 6,0 a3,3.6 0 1,0 -6,0" />
+    <path android:fillColor="#1F1B16" android:pathData="M63,52 m-3,0 a3,3.6 0 1,0 6,0 a3,3.6 0 1,0 -6,0" />
+    <!-- cheeks -->
+    <path android:fillColor="#F7A99C" android:pathData="M40,61 m-3,0 a3,2 0 1,0 6,0 a3,2 0 1,0 -6,0" />
+    <path android:fillColor="#F7A99C" android:pathData="M68,61 m-3,0 a3,2 0 1,0 6,0 a3,2 0 1,0 -6,0" />
+    <!-- smile -->
+    <path android:strokeColor="#1F1B16" android:strokeWidth="2.4" android:strokeLineCap="round"
+        android:pathData="M47,62 Q54,69 61,62" />
+</vector>
